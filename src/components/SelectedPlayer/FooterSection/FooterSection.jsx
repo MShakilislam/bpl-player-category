@@ -27,9 +27,21 @@ const FooterSection = () => {
                     <div className='flex  flex-col '>
                         <h2 className='text-white font-bold text-2xl'>Subscribe</h2>
                         <p className='text-gray-300 py-5'>Subscribe to our newsletter for the <br /> latest updates.</p>
-                        <form action="">
-                            <input className='flex-1 md:max-w-[350px] sm:min-w-[200px] px-4 py-2 text-gray-700 focus:outline-none bg-white rounded-l-2xl' type="text" placeholder='Your Email' />
-                            <button className='px-5 cursor-pointer py-2 font-semibold text-black rounded-r-full bg-gradient-to-r from-yellow-200 via-pink-300 to-orange-400 hover:from-yellow-300 hover:to-orange-500 transition-all duration-300'>Subscribe</button>
+                        <form
+                            action="#"
+                            class="flex items-center justify-center w-full max-w-[500px] px-2"
+                        >
+                            <input
+                                type="email"
+                                placeholder="Enter your email"
+                                class="flex-1 min-w-[100px] sm:min-w-[100px] md:min-w-[200px] px-2 sm:px-4 py-2 text-gray-700 bg-white focus:outline-none rounded-l-full text-sm sm:text-base"
+                            />
+                            <button
+                                type="submit"
+                                class="px-3 sm:px-5 py-2 font-semibold text-black rounded-r-full bg-gradient-to-r from-yellow-200 via-pink-300 to-orange-400 hover:from-yellow-300 hover:to-orange-500 transition-all duration-300 cursor-pointer whitespace-nowrap text-sm sm:text-base"
+                            >
+                                Subscribe
+                            </button>
                         </form>
                     </div>
                 </div>
